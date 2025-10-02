@@ -1,0 +1,5 @@
+{
+  "name": "Tạo Ảnh Trung Thu Cho Bé",
+  "description": "Một ứng dụng web đơn giản sử dụng API Gemini để tạo ra những bức ảnh theo chủ đề Tết Trung Thu tuyệt đẹp cho các bé. Chỉ cần nhập mô tả và xem điều kỳ diệu xảy ra.",
+  "requestFramePermissions": []
+}
